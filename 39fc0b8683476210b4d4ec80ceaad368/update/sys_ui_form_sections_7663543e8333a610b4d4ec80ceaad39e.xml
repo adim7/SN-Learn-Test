@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="7663543e8333a610b4d4ec80ceaad39e" sys_domain="global" table="x_942105_learn_tes_position_description" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-08 21:13:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3663543e8333a610b4d4ec80ceaad3a2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_942105_learn_tes_position_description" name="x_942105_learn_tes_position_description" sys_domain="global" view="Default view">7663543e8333a610b4d4ec80ceaad39e</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_942105_learn_tes_position_description" sys_domain="global" view="Default view">e4b46fbe83ab2210b4d4ec80ceaad36a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-08 21:13:34</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_942105_learn_tes_position_description</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-08 21:13:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>7663543e8333a610b4d4ec80ceaad39e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_942105_learn_tes_position_description</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+            <sys_update_name>sys_ui_form_sections_7663543e8333a610b4d4ec80ceaad39e</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-08 21:13:34</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

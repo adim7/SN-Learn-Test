@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="DELETE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Local</local_or_existing>
+        <name>x_942105_learn_tes_pd_library</name>
+        <operation display_value="write">write</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-01 00:58:48</sys_created_on>
+        <sys_id>a8f91ef983983210b4d4ec80ceaad302</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_942105_learn_tes_pd_library</sys_name>
+        <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+        <sys_update_name>sys_security_acl_a8f91ef983983210b4d4ec80ceaad302</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-01 00:58:48</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</application>
+        <file_path/>
+        <instance_id>525fd6f71b2e71d41024eb9b2d4bcb11</instance_id>
+        <instance_name>dev222539</instance_name>
+        <name>sys_security_acl_a8f91ef983983210b4d4ec80ceaad302</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><decision_type>allow</decision_type><description/><local_or_existing>Local</local_or_existing><name>x_942105_learn_tes_pd_library</name><operation display_value="write">write</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-01 00:58:48</sys_created_on><sys_id>a8f91ef983983210b4d4ec80ceaad302</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_942105_learn_tes_pd_library</sys_name><sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package><sys_policy/><sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope><sys_update_name>sys_security_acl_a8f91ef983983210b4d4ec80ceaad302</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-01 00:58:48</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+        <payload_hash>1259462086</payload_hash>
+        <record_name>x_942105_learn_tes_pd_library</record_name>
+        <reverted_from/>
+        <source>fdfc87c683476210b4d4ec80ceaad3b5</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-01 00:58:48</sys_created_on>
+        <sys_id>28f91ef983983210b4d4ec80ceaad309</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1999d476fed0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-01 00:58:48</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>2cf91ef908983210db85ecb446266908</update_guid>
+        <update_guid_history>2cf91ef908983210db85ecb446266908:1259462086</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-01 01:10:15</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>99e4a3f1852c47129d5e86d9b0d7bad1</sys_id>
+        <sys_metadata>a8f91ef983983210b4d4ec80ceaad302</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_942105_learn_tes_pd_library</sys_name>
+        <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+        <sys_parent display_value="">7ee99af983983210b4d4ec80ceaad33a</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+        <sys_scope_delete display_value="">216809ae76934460817f246a4e231a90</sys_scope_delete>
+        <sys_update_name>sys_security_acl_a8f91ef983983210b4d4ec80ceaad302</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_a8f91ef983983210b4d4ec80ceaad302">28f91ef983983210b4d4ec80ceaad309</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-01 01:10:15</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

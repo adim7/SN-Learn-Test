@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_hr_core_service">
+    <sn_hr_core_service action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <approval_options/>
+        <at_a_glance_uib_view display_value="At a Glance UIB" name="ataglance_uib">88c750695331301038e4ddeeff7b12ca</at_a_glance_uib_view>
+        <auto_close_case>false</auto_close_case>
+        <auto_close_offset/>
+        <auto_move_attachments>false</auto_move_attachments>
+        <badge display_value="HR">6439a617c3b00300b599b4ad81d3ae57</badge>
+        <case_creation_service_config/>
+        <case_options>0b856271535312003066a5f4a11c08b7,61d2cc34731300107d05e2596bf6a7b6</case_options>
+        <close_when/>
+        <description/>
+        <employee_document_type/>
+        <flow display_value="Create task for case">92d1027ceba1111017642fd05d522864</flow>
+        <fulfillment_instructions/>
+        <fulfillment_type>flow</fulfillment_type>
+        <header_config_opened_for display_value="Default for opened for/approver">86d9872eb3900300f5302ddc16a8dc8b</header_config_opened_for>
+        <header_config_subject_person display_value="Default for subject person/task assigned to">c4e9872eb3900300f5302ddc16a8dc91</header_config_subject_person>
+        <hr_criteria/>
+        <le_type/>
+        <name>Classification Action Request</name>
+        <producer/>
+        <service_table>sn_hr_core_case_workforce_admin</service_table>
+        <service_table_fields>number,state,subject_person,hr_service,short_description,assigned_to,assignment_group,description,rich_description,department,document_template,generated_document,hr_profile,location,opened_by,opened_for,priority</service_table_fields>
+        <subject_person_access>true</subject_person_access>
+        <subject_person_related_lists/>
+        <sys_class_name>sn_hr_core_service</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-01 20:12:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>20cf1e0283d0b210b4d4ec80ceaad33f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Classification Action Request</sys_name>
+        <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+        <sys_update_name>sn_hr_core_service_20cf1e0283d0b210b4d4ec80ceaad33f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 19:21:28</sys_updated_on>
+        <template display_value="Classification Action Request">786c361783503210b4d4ec80ceaad345</template>
+        <topic_detail display_value="Profile Update">b8073415c3022200b599b4ad81d3ae87</topic_detail>
+        <value>classification_action_request</value>
+        <workflow_detail/>
+    </sn_hr_core_service>
+    <sys_translated_text action="delete_multiple" query="documentkey=20cf1e0283d0b210b4d4ec80ceaad33f"/>
+</record_update>

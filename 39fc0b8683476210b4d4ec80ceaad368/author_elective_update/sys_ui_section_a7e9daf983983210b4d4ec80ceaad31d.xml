@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="Access Settings" section_id="a7e9daf983983210b4d4ec80ceaad31d" sys_domain="global" table="x_942105_learn_tes_pd_library" version="3" view="workspace">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>inherited_access</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-01 00:58:45</sys_created_on>
+            <sys_id>abe9daf983983210b4d4ec80ceaad31f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Access Settings" display_value="Access Settings" name="x_942105_learn_tes_pd_library" sys_domain="global" view="5641dfecdc1212104f34465061b06aad">a7e9daf983983210b4d4ec80ceaad31d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-01 00:58:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>admins_access</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-01 00:58:45</sys_created_on>
+            <sys_id>2be9daf983983210b4d4ec80ceaad31e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Access Settings" display_value="Access Settings" name="x_942105_learn_tes_pd_library" sys_domain="global" view="5641dfecdc1212104f34465061b06aad">a7e9daf983983210b4d4ec80ceaad31d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-01 00:58:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-01 00:58:45</sys_created_on>
+            <sys_id>afe9daf983983210b4d4ec80ceaad31e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Access Settings" display_value="Access Settings" name="x_942105_learn_tes_pd_library" sys_domain="global" view="5641dfecdc1212104f34465061b06aad">a7e9daf983983210b4d4ec80ceaad31d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-01 00:58:45</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>share_access</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-01 00:58:45</sys_created_on>
+            <sys_id>27e9daf983983210b4d4ec80ceaad31f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Access Settings" display_value="Access Settings" name="x_942105_learn_tes_pd_library" sys_domain="global" view="5641dfecdc1212104f34465061b06aad">a7e9daf983983210b4d4ec80ceaad31d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-01 00:58:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>Access Settings</caption>
+            <header>false</header>
+            <name>x_942105_learn_tes_pd_library</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-01 00:58:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a7e9daf983983210b4d4ec80ceaad31d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_942105_learn_tes_pd_library</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+            <sys_update_name>sys_ui_section_a7e9daf983983210b4d4ec80ceaad31d</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-01 00:58:45</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Workspace" name="workspace">5641dfecdc1212104f34465061b06aad</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</application>
+        <file_path/>
+        <instance_id>525fd6f71b2e71d41024eb9b2d4bcb11</instance_id>
+        <instance_name>dev222539</instance_name>
+        <name>sys_ui_section_a7e9daf983983210b4d4ec80ceaad31d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Access Settings" section_id="a7e9daf983983210b4d4ec80ceaad31d" sys_domain="global" table="x_942105_learn_tes_pd_library" version="3" view="workspace"><sys_ui_element action="INSERT_OR_UPDATE"><element>inherited_access</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-01 00:58:45</sys_created_on><sys_id>abe9daf983983210b4d4ec80ceaad31f</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Access Settings" display_value="Access Settings" name="x_942105_learn_tes_pd_library" sys_domain="global" view="5641dfecdc1212104f34465061b06aad">a7e9daf983983210b4d4ec80ceaad31d</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-01 00:58:45</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>admins_access</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-01 00:58:45</sys_created_on><sys_id>2be9daf983983210b4d4ec80ceaad31e</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Access Settings" display_value="Access Settings" name="x_942105_learn_tes_pd_library" sys_domain="global" view="5641dfecdc1212104f34465061b06aad">a7e9daf983983210b4d4ec80ceaad31d</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-01 00:58:45</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-01 00:58:45</sys_created_on><sys_id>afe9daf983983210b4d4ec80ceaad31e</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Access Settings" display_value="Access Settings" name="x_942105_learn_tes_pd_library" sys_domain="global" view="5641dfecdc1212104f34465061b06aad">a7e9daf983983210b4d4ec80ceaad31d</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-01 00:58:45</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>share_access</element><position>3</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-01 00:58:45</sys_created_on><sys_id>27e9daf983983210b4d4ec80ceaad31f</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Access Settings" display_value="Access Settings" name="x_942105_learn_tes_pd_library" sys_domain="global" view="5641dfecdc1212104f34465061b06aad">a7e9daf983983210b4d4ec80ceaad31d</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-01 00:58:45</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Access Settings</caption><header>false</header><name>x_942105_learn_tes_pd_library</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-01 00:58:45</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>a7e9daf983983210b4d4ec80ceaad31d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_942105_learn_tes_pd_library</sys_name><sys_overrides/><sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package><sys_policy/><sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope><sys_update_name>sys_ui_section_a7e9daf983983210b4d4ec80ceaad31d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-01 00:58:45</sys_updated_on><sys_user/><title>false</title><view display_value="Workspace" name="workspace">5641dfecdc1212104f34465061b06aad</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>681036136</payload_hash>
+        <record_name>PD Library</record_name>
+        <reverted_from/>
+        <source>fdfc87c683476210b4d4ec80ceaad3b5</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-01 00:58:45</sys_created_on>
+        <sys_id>ebe9daf983983210b4d4ec80ceaad321</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1999d4762a60000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-01 00:58:45</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>63e9daf98798321028929d7013af9721</update_guid>
+        <update_guid_history>63e9daf98798321028929d7013af9721:681036136</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-01 01:10:19</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>60e34747e4dd4641b352a11f64e95b11</sys_id>
+        <sys_metadata>a7e9daf983983210b4d4ec80ceaad31d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Access Settings</sys_name>
+        <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+        <sys_parent display_value="">a6e99af983983210b4d4ec80ceaad337</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+        <sys_scope_delete display_value="">216809ae76934460817f246a4e231a90</sys_scope_delete>
+        <sys_update_name>sys_ui_section_a7e9daf983983210b4d4ec80ceaad31d</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_a7e9daf983983210b4d4ec80ceaad31d">ebe9daf983983210b4d4ec80ceaad321</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-01 01:10:19</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

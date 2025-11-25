@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rte_eb_etl_entity">
+    <sys_rte_eb_etl_entity action="INSERT_OR_UPDATE">
+        <child_id_field/>
+        <name>Target_x_942105_learn_tes_occupation</name>
+        <parent_entity/>
+        <parent_id_field/>
+        <path>x_942105_learn_tes_occupation</path>
+        <run_business_rules>true</run_business_rules>
+        <synchronize_inserts>false</synchronize_inserts>
+        <sys_class_name>sys_rte_eb_etl_entity</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-09 18:02:06</sys_created_on>
+        <sys_id>b721b88f83bbe610b4d4ec80ceaad378</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Target_x_942105_learn_tes_occupation</sys_name>
+        <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+        <sys_policy/>
+        <sys_rte_eb_definition display_value="Occupation Data Mapping_etl_ihub">ab21384f83bbe610b4d4ec80ceaad322</sys_rte_eb_definition>
+        <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+        <sys_update_name>sys_rte_eb_etl_entity_b721b88f83bbe610b4d4ec80ceaad378</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-09 18:02:06</sys_updated_on>
+        <table>x_942105_learn_tes_occupation</table>
+    </sys_rte_eb_etl_entity>
+</record_update>

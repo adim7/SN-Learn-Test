@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_doc_participant">
+    <sn_doc_participant action="DELETE">
+        <action>sign</action>
+        <advanced_script_toggle>false</advanced_script_toggle>
+        <date_offset_quantity>0</date_offset_quantity>
+        <date_offset_type>on</date_offset_type>
+        <date_offset_units/>
+        <doc_task_template/>
+        <doc_template_table>sn_hr_core_case_workforce_admin</doc_template_table>
+        <doc_template_user>case_support_team</doc_template_user>
+        <document_template display_value="CAR2">4c633a5b83103210b4d4ec80ceaad3ec</document_template>
+        <due_date_source/>
+        <name>ER</name>
+        <optional>false</optional>
+        <order>300</order>
+        <participant_email/>
+        <participant_name/>
+        <script/>
+        <signature_height>40</signature_height>
+        <signature_width>100</signature_width>
+        <sys_class_name>sn_doc_participant</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 18:58:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>84777e9f83103210b4d4ec80ceaad359</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ER</sys_name>
+        <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+        <sys_update_name>sn_doc_participant_84777e9f83103210b4d4ec80ceaad359</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 18:58:54</sys_updated_on>
+    </sn_doc_participant>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</application>
+        <file_path/>
+        <instance_id>525fd6f71b2e71d41024eb9b2d4bcb11</instance_id>
+        <instance_name>dev222539</instance_name>
+        <name>sn_doc_participant_84777e9f83103210b4d4ec80ceaad359</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_doc_participant"><sn_doc_participant action="INSERT_OR_UPDATE"><action>sign</action><advanced_script_toggle>false</advanced_script_toggle><date_offset_quantity>0</date_offset_quantity><date_offset_type>on</date_offset_type><date_offset_units/><doc_task_template/><doc_template_table>sn_hr_core_case_workforce_admin</doc_template_table><doc_template_user>case_support_team</doc_template_user><document_template display_value="CAR2">4c633a5b83103210b4d4ec80ceaad3ec</document_template><due_date_source/><name>ER</name><optional>false</optional><order>300</order><participant_email/><participant_name/><script/><signature_height>40</signature_height><signature_width>100</signature_width><sys_class_name>sn_doc_participant</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-05 18:58:54</sys_created_on><sys_domain>global</sys_domain><sys_id>84777e9f83103210b4d4ec80ceaad359</sys_id><sys_mod_count>0</sys_mod_count><sys_name>ER</sys_name><sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package><sys_policy/><sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope><sys_update_name>sn_doc_participant_84777e9f83103210b4d4ec80ceaad359</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-05 18:58:54</sys_updated_on></sn_doc_participant></record_update>]]></payload>
+        <payload_hash>417515796</payload_hash>
+        <record_name>ER</record_name>
+        <reverted_from/>
+        <source>fdfc87c683476210b4d4ec80ceaad3b5</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 18:58:54</sys_created_on>
+        <sys_id>2587badf83103210b4d4ec80ceaad36e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199b5bdbcdc0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 18:58:54</sys_updated_on>
+        <type>Participant</type>
+        <update_guid>2987badf3f1032100c61b96c19d3eb6d</update_guid>
+        <update_guid_history>2987badf3f1032100c61b96c19d3eb6d:417515796</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="ER">5cfc71c183e43610b4d4ec80ceaad37d</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-11 01:12:21</sys_created_on>
+        <sys_db_object display_value="" name="sn_doc_participant">sn_doc_participant</sys_db_object>
+        <sys_id>16cdf747e47b4e6eb37804576dc2cc84</sys_id>
+        <sys_metadata>84777e9f83103210b4d4ec80ceaad359</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ER</sys_name>
+        <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+        <sys_scope_delete display_value="">216809ae76934460817f246a4e231a90</sys_scope_delete>
+        <sys_update_name>sn_doc_participant_84777e9f83103210b4d4ec80ceaad359</sys_update_name>
+        <sys_update_version display_value="sn_doc_participant_84777e9f83103210b4d4ec80ceaad359">2587badf83103210b4d4ec80ceaad36e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-11 01:12:21</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

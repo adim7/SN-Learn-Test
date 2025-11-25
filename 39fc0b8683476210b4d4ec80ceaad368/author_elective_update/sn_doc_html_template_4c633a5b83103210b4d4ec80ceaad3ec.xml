@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_doc_html_template">
+    <sn_doc_html_template action="DELETE">
+        <acknowledgement_text>Use the Position Change form to add a position that an employee is eligible to work. It records their position, whether it's a primary or secondary position, and the job’s pay rate.&#13;
+</acknowledgement_text>
+        <active>true</active>
+        <category display_value="Position Management">32b3729b83103210b4d4ec80ceaad3d7</category>
+        <custom_font/>
+        <end_date/>
+        <footer_image/>
+        <footer_image_height>50</footer_image_height>
+        <footer_image_position>CENTER</footer_image_position>
+        <footnote/>
+        <footnote_position>RIGHT</footnote_position>
+        <footnote_vertical_position>BELOW</footnote_vertical_position>
+        <header_image/>
+        <header_image_height>50</header_image_height>
+        <header_image_position>CENTER</header_image_position>
+        <html_script_body><![CDATA[<sn-toc>${signature:Program}${signature:Budget}${signature:ER}{Table of Contents}</sn-toc>
+<p>Number: ${number}</p>
+<p>Opened by: ${opened_by}</p>
+<p>&nbsp;</p>
+<p>Description(description): ${description}</p>
+<p>&nbsp;</p>
+<p>${signature:Program}</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>]]></html_script_body>
+        <language>en</language>
+        <left_right_margin>36</left_right_margin>
+        <name>CAR2</name>
+        <owner/>
+        <page_number_config display_value="Default">afd4fc91c7023010da58d25827c26092</page_number_config>
+        <page_size>LETTER</page_size>
+        <set_signing_order>true</set_signing_order>
+        <signing_type>servicenow_sign</signing_type>
+        <source_template/>
+        <start_date/>
+        <state>draft</state>
+        <storage_destination>attachment</storage_destination>
+        <sys_class_name>sn_doc_html_template</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 18:46:27</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>4c633a5b83103210b4d4ec80ceaad3ec</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>CAR2</sys_name>
+        <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+        <sys_update_name>sn_doc_html_template_4c633a5b83103210b4d4ec80ceaad3ec</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 19:10:03</sys_updated_on>
+        <table>rm_story</table>
+        <template_date_format/>
+        <toc_config display_value="Default">ef843c91c7023010da58d25827c2605c</toc_config>
+        <top_bottom_margin>72</top_bottom_margin>
+        <user_criteria/>
+    </sn_doc_html_template>
+    <sys_translated_text action="DELETE" query="documentkey=4c633a5b83103210b4d4ec80ceaad3ec"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</application>
+        <file_path/>
+        <instance_id>525fd6f71b2e71d41024eb9b2d4bcb11</instance_id>
+        <instance_name>dev222539</instance_name>
+        <name>sn_doc_html_template_4c633a5b83103210b4d4ec80ceaad3ec</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sn_doc_html_template"&gt;&lt;sn_doc_html_template action="INSERT_OR_UPDATE"&gt;&lt;acknowledgement_text&gt;Use the Position Change form to add a position that an employee is eligible to work. It records their position, whether it's a primary or secondary position, and the job’s pay rate.&amp;#13;
+&lt;/acknowledgement_text&gt;&lt;active&gt;true&lt;/active&gt;&lt;category display_value="Position Management"&gt;32b3729b83103210b4d4ec80ceaad3d7&lt;/category&gt;&lt;custom_font/&gt;&lt;end_date/&gt;&lt;footer_image/&gt;&lt;footer_image_height&gt;50&lt;/footer_image_height&gt;&lt;footer_image_position&gt;CENTER&lt;/footer_image_position&gt;&lt;footnote/&gt;&lt;footnote_position&gt;RIGHT&lt;/footnote_position&gt;&lt;footnote_vertical_position&gt;BELOW&lt;/footnote_vertical_position&gt;&lt;header_image/&gt;&lt;header_image_height&gt;50&lt;/header_image_height&gt;&lt;header_image_position&gt;CENTER&lt;/header_image_position&gt;&lt;html_script_body&gt;&lt;![CDATA[&lt;sn-toc&gt;${signature:Program}${signature:Budget}${signature:ER}{Table of Contents}&lt;/sn-toc&gt;
+&lt;p&gt;Number: ${number}&lt;/p&gt;
+&lt;p&gt;Opened by: ${opened_by}&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;Description(description): ${description}&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;${signature:Program}&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;]]&gt;&lt;/html_script_body&gt;&lt;language&gt;en&lt;/language&gt;&lt;left_right_margin&gt;36&lt;/left_right_margin&gt;&lt;name&gt;CAR2&lt;/name&gt;&lt;owner/&gt;&lt;page_number_config display_value="Default"&gt;afd4fc91c7023010da58d25827c26092&lt;/page_number_config&gt;&lt;page_size&gt;LETTER&lt;/page_size&gt;&lt;set_signing_order&gt;true&lt;/set_signing_order&gt;&lt;signing_type&gt;servicenow_sign&lt;/signing_type&gt;&lt;source_template/&gt;&lt;start_date/&gt;&lt;state&gt;draft&lt;/state&gt;&lt;storage_destination&gt;attachment&lt;/storage_destination&gt;&lt;sys_class_name&gt;sn_doc_html_template&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-05 18:46:27&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_id&gt;4c633a5b83103210b4d4ec80ceaad3ec&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name&gt;CAR2&lt;/sys_name&gt;&lt;sys_package display_value="Learn-Test" source="x_942105_learn_tes"&gt;39fc0b8683476210b4d4ec80ceaad368&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Learn-Test"&gt;39fc0b8683476210b4d4ec80ceaad368&lt;/sys_scope&gt;&lt;sys_update_name&gt;sn_doc_html_template_4c633a5b83103210b4d4ec80ceaad3ec&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-05 19:10:03&lt;/sys_updated_on&gt;&lt;table&gt;rm_story&lt;/table&gt;&lt;template_date_format/&gt;&lt;toc_config display_value="Default"&gt;ef843c91c7023010da58d25827c2605c&lt;/toc_config&gt;&lt;top_bottom_margin&gt;72&lt;/top_bottom_margin&gt;&lt;user_criteria/&gt;&lt;/sn_doc_html_template&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=4c633a5b83103210b4d4ec80ceaad3ec"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>347570445</payload_hash>
+        <record_name>CAR2</record_name>
+        <reverted_from/>
+        <source>fdfc87c683476210b4d4ec80ceaad3b5</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 19:10:03</sys_created_on>
+        <sys_id>bc1a369383503210b4d4ec80ceaad312</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199b5c7f2510000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 19:10:03</sys_updated_on>
+        <type>HTML Template</type>
+        <update_guid>741a3693da503210ab608da22e735912</update_guid>
+        <update_guid_history>741a3693da503210ab608da22e735912:347570445,7d597693ce5032107b82ccd37bf0fbb6:-898291823,a28576dba21032103172bea49aedc6df:-1232909733,cfa4b29bba1032106ce6284f493daea5:-390597481</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="CAR2">d4fc71c183e43610b4d4ec80ceaad37a</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-11 01:12:21</sys_created_on>
+        <sys_db_object display_value="" name="sn_doc_html_template">sn_doc_html_template</sys_db_object>
+        <sys_id>86470dbb1811459daaa62950a39e82e1</sys_id>
+        <sys_metadata>4c633a5b83103210b4d4ec80ceaad3ec</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>CAR2</sys_name>
+        <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+        <sys_scope_delete display_value="">216809ae76934460817f246a4e231a90</sys_scope_delete>
+        <sys_update_name>sn_doc_html_template_4c633a5b83103210b4d4ec80ceaad3ec</sys_update_name>
+        <sys_update_version display_value="sn_doc_html_template_4c633a5b83103210b4d4ec80ceaad3ec">bc1a369383503210b4d4ec80ceaad312</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-11 01:12:21</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

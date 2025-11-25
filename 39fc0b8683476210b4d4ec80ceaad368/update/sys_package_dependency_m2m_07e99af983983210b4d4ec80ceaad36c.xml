@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Document Management" source="com.snc.platform_document_management">a8c243d383231210b4d4ec80ceaad33f</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-01 00:58:42</sys_created_on>
+        <sys_id>07e99af983983210b4d4ec80ceaad36c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-01 00:58:42</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

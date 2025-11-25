@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b021f48f83bbe610b4d4ec80ceaad350" extends="sn_fedtables_occupational_category" label="Occupation" max_length="40" name="x_942105_learn_tes_occupation" type="collection">
+        <element label="Occupation Category Code" max_length="40" name="occupation_category_code" type="string"/>
+        <element label="Occupation Description" max_length="40" name="occupation_description" type="string"/>
+        <element label="Occupation Category Description" max_length="40" name="occupation_category_description" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="1" label="Occupation Type" max_length="40" name="occupation_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="General Schedule" sequence="0" value="general_schedule"/>
+                <element inactive_on_update="false" label="Wage Grade" sequence="1" value="wage_grade"/>
+            </choice>
+        </element>
+    </element>
+</database>

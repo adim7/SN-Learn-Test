@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1aa463ba83eb2210b4d4ec80ceaad37a" label="Position Description" max_length="40" name="x_942105_learn_tes_position_description" type="collection">
+        <element label="Employee Signature (Optional)" max_length="40" name="employee_signature_optional" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" display="true" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Subject to IA Action" max_length="40" name="subject_to_ia_action" type="boolean"/>
+        <element label="OPM Certification Number" max_length="40" name="opm_certification_number" type="string"/>
+        <element choice="3" label="Reason for Submission" max_length="40" name="reason_for_submission" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Redescription" sequence="1" value="redescription"/>
+                <element inactive_on_update="false" label="Reestablishment" sequence="2" value="reestablishment"/>
+                <element inactive_on_update="false" label="Other" sequence="3" value="other"/>
+                <element inactive_on_update="false" label="New" sequence="0" value="new"/>
+            </choice>
+        </element>
+        <element choice="3" default="exempt" label="Fair Labor Standards Act (FLSA)" max_length="40" name="fair_labor_standards_act_flsa" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Exempt" sequence="0" value="exempt"/>
+                <element inactive_on_update="false" label="Nonexempt" sequence="1" value="nonexempt"/>
+            </choice>
+        </element>
+        <element label="Competitive Level Code" max_length="40" name="competitive_level_code" type="string"/>
+        <element label="Organizational Code" max_length="32" name="organizational_code" reference="sn_fedtables_organization_code" type="reference"/>
+        <element attributes="encode_utf8=false" label="Employing Office Location" max_length="32" name="employing_office_location" reference="cmn_location" type="reference"/>
+        <element attributes="encode_utf8=false" hint="If different from Official title" label="Organizational Title of Position" max_length="32" name="organizational_title" reference="sn_hr_core_job_profile" type="reference"/>
+        <element attributes="encode_utf8=false" label="Duty Station" max_length="32" name="duty_station" reference="sn_fedtables_duty_station" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Position Is" max_length="40" name="position_is" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Supervisory" sequence="0" value="supervisory"/>
+                <element inactive_on_update="false" label="Managerial" sequence="1" value="managerial"/>
+            </choice>
+        </element>
+        <element label="Specify Excepted Position Status" max_length="400" name="specify_excepted_position_status" type="string"/>
+        <element label="New Insert Timestamp" max_length="40" name="u_insert_timestamp_3" type="insert_timestamp"/>
+        <element default="javascript:current.getTableName();" dynamic_default_value="b5cb83a85f220100a9ad2572f2b4773c" label="Class" max_length="80" name="sys_class_name" type="sys_class_name" use_dynamic_default="true"/>
+        <element attributes="encode_utf8=false" label="Official Title of Position" max_length="32" name="u_official_title_of_position" reference="x_942105_learn_tes_position" type="reference"/>
+        <element choice="1" label="Classified/Graded by" max_length="40" name="classified_graded_by" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="a. Office of Personnel Management" sequence="0" value="a_office_of_personnel_management"/>
+                <element inactive_on_update="false" label="e. Recommended by Supervisor or Initiating Office" sequence="4" value="e_recommended_by_supervisor_or_initiating_office"/>
+                <element inactive_on_update="false" label="b. Dept, Agency or Establishment" sequence="1" value="b_dept_agency_or_establishment"/>
+                <element inactive_on_update="false" label="c. Second Level Review" sequence="2" value="c_second_level_review"/>
+                <element inactive_on_update="false" label="d. First Level Review" sequence="3" value="d_first_level_review"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Position Status" max_length="40" name="position_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="SES (CR)" sequence="3" value="ses_cr"/>
+                <element inactive_on_update="false" label="Competitive" sequence="0" value="competitive"/>
+                <element inactive_on_update="false" label="Excepted" sequence="1" value="excepted"/>
+                <element inactive_on_update="false" label="SES (Gen.)" sequence="2" value="ses_gen"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Name of Employee" max_length="32" name="name_of_employee" reference="sn_hr_core_profile" type="reference"/>
+        <element attributes="encode_utf8=false" label="Department, Agency, or Establishment" max_length="32" name="u_department_agency_establishment" reference="cmn_department" type="reference"/>
+        <element choice="1" label="Financial Statements Required" max_length="40" name="financial_statements_required" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Executive Personnel Financial Disclosure" sequence="0" value="executive_personnel_financial_disclosure"/>
+                <element inactive_on_update="false" label="Employment and Financial Interest" sequence="1" value="employment_and_financial_interest"/>
+            </choice>
+        </element>
+        <element label="If Other, Explanation" max_length="400" name="if_other_explanation" type="string"/>
+        <element choice="3" label="Service" max_length="40" name="service" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Head Quarters" sequence="1" value="head_quarters"/>
+                <element inactive_on_update="false" label="Field" sequence="0" value="field"/>
+            </choice>
+        </element>
+        <element label="Employee Review" max_length="40" name="employee_review" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Status" max_length="40" name="u_status" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Work In Progress" sequence="1" value="work in progress"/>
+                <element inactive_on_update="false" label="Complete" sequence="2" value="complete"/>
+                <element inactive_on_update="false" label="Open" sequence="0" value="open"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Sensitivity" max_length="40" name="sensitivity" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="2-Noncritical Sensitive" sequence="1" value="noncritical_sensitive"/>
+                <element inactive_on_update="false" label="1-Non-Sensitive" sequence="0" value="non_sensitive"/>
+                <element inactive_on_update="false" label="3-Critical" sequence="2" value="critical"/>
+                <element inactive_on_update="false" label="4-Special Sensitive" sequence="3" value="special_sensitive"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Versioned Document" max_length="32" name="u_v_doc" reference="dms_document" type="reference"/>
+        <element attributes="encode_utf8=false" label="Agency Position No." max_length="32" name="agency_position_no" reference="sn_hr_core_position" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Fully Executed Document" max_length="1024" name="u_fully_executed_doc" type="url"/>
+        <element label="Agency Use" max_length="40" name="agency_use" type="string"/>
+        <index name="index">
+            <element name="agency_position_no"/>
+        </index>
+        <index name="index2">
+            <element name="duty_station"/>
+        </index>
+        <index name="index3">
+            <element name="employing_office_location"/>
+        </index>
+        <index name="index4">
+            <element name="name_of_employee"/>
+        </index>
+        <index name="index5">
+            <element name="organizational_code"/>
+        </index>
+        <index name="index6">
+            <element name="organizational_title"/>
+        </index>
+        <index name="index7">
+            <element name="sys_class_name"/>
+        </index>
+        <index name="index8">
+            <element name="u_official_title_of_position"/>
+        </index>
+        <index name="index9">
+            <element name="u_v_doc"/>
+        </index>
+    </element>
+</database>

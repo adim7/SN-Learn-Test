@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_fully_executed_doc" label="Fully Executed Document" language="en" table="x_942105_learn_tes_position_description">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_fully_executed_doc</element>
+            <help/>
+            <hint/>
+            <label>Fully Executed Document</label>
+            <language>en</language>
+            <name>x_942105_learn_tes_position_description</name>
+            <plural>Fully Executed Documents</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-22 10:22:06</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Fully Executed Document</sys_name>
+            <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+            <sys_update_name>sys_documentation_x_942105_learn_tes_position_description_u_fully_executed_doc_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-22 10:22:06</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="aca7f40b83fbe610b4d4ec80ceaad32e" extends="sn_hr_core_position" label="Position" max_length="40" name="x_942105_learn_tes_position" type="collection">
+        <element label="Occupational Code" max_length="32" name="occupational_code" reference="x_942105_learn_tes_occupation" type="reference"/>
+        <element label="Title" max_length="40" name="title" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Grade" max_length="32" name="grade" reference="sn_fedtables_grade_level_class_rank_or_pay_band" type="reference" use_dependent_field="true"/>
+        <element label="Title Description" max_length="40" name="title_description" type="string"/>
+        <element label="Pay Plan" max_length="32" name="pay_plan" reference="sn_fedtables_pay_plan" type="reference"/>
+        <element label="Position Sensitivity" max_length="32" name="position_sensitivity" reference="sn_fedtables_position_sensitivity_and_risk" type="reference"/>
+        <element choice="1" label="Position Type" max_length="40" name="position_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Supervisory" sequence="0" value="supervisory"/>
+                <element inactive_on_update="false" label="Managerial" sequence="1" value="managerial"/>
+            </choice>
+        </element>
+        <element choice="1" label="Position Status" max_length="40" name="position_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Excepted" sequence="1" value="excepted"/>
+                <element inactive_on_update="false" label="SES (CR)" sequence="3" value="ses_cr"/>
+                <element inactive_on_update="false" label="Competitive" sequence="0" value="competitive"/>
+                <element inactive_on_update="false" label="SES (Gen.)" sequence="2" value="ses_gen"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="grade"/>
+        </index>
+        <index name="index2">
+            <element name="occupational_code"/>
+        </index>
+        <index name="index3">
+            <element name="pay_plan"/>
+        </index>
+        <index name="index4">
+            <element name="position_sensitivity"/>
+        </index>
+    </element>
+</database>

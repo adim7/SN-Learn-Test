@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_action_view">
+    <sys_ui_action_view action="DELETE">
+        <sys_class_name>sys_ui_action_view</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-01 20:40:39</sys_created_on>
+        <sys_id>2478264e83d0b210b4d4ec80ceaad379</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create HR Case.CAR</sys_name>
+        <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+        <sys_ui_action display_value="Create HR Case">eef7e2ca83d0b210b4d4ec80ceaad31e</sys_ui_action>
+        <sys_ui_view display_value="CAR" name="CAR">52262dc6835c7210b4d4ec80ceaad360</sys_ui_view>
+        <sys_update_name>sys_ui_action_view_2478264e83d0b210b4d4ec80ceaad379</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-01 20:40:39</sys_updated_on>
+        <visibility>include</visibility>
+    </sys_ui_action_view>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</application>
+        <file_path/>
+        <instance_id>525fd6f71b2e71d41024eb9b2d4bcb11</instance_id>
+        <instance_name>dev222539</instance_name>
+        <name>sys_ui_action_view_2478264e83d0b210b4d4ec80ceaad379</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_action_view"><sys_ui_action_view action="INSERT_OR_UPDATE"><sys_class_name>sys_ui_action_view</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-01 20:40:39</sys_created_on><sys_id>2478264e83d0b210b4d4ec80ceaad379</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Create HR Case.CAR</sys_name><sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package><sys_policy/><sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope><sys_ui_action display_value="Create HR Case">eef7e2ca83d0b210b4d4ec80ceaad31e</sys_ui_action><sys_ui_view display_value="CAR" name="CAR">52262dc6835c7210b4d4ec80ceaad360</sys_ui_view><sys_update_name>sys_ui_action_view_2478264e83d0b210b4d4ec80ceaad379</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-01 20:40:39</sys_updated_on><visibility>include</visibility></sys_ui_action_view></record_update>]]></payload>
+        <payload_hash>848195577</payload_hash>
+        <record_name>include</record_name>
+        <reverted_from/>
+        <source>fdfc87c683476210b4d4ec80ceaad3b5</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-01 20:40:39</sys_created_on>
+        <sys_id>a878264e83d0b210b4d4ec80ceaad37c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199a18172330000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-01 20:40:39</sys_updated_on>
+        <type>UI View Action</type>
+        <update_guid>ac78264eacd0b2108f5658ed41452c7b</update_guid>
+        <update_guid_history>ac78264eacd0b2108f5658ed41452c7b:848195577</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-01 20:42:39</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_action_view">sys_ui_action_view</sys_db_object>
+        <sys_id>da9f25fe901b40cab2f8341280316731</sys_id>
+        <sys_metadata>2478264e83d0b210b4d4ec80ceaad379</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create HR Case.CAR</sys_name>
+        <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+        <sys_parent display_value="Create HR Case">eef7e2ca83d0b210b4d4ec80ceaad31e</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+        <sys_scope_delete display_value="">216809ae76934460817f246a4e231a90</sys_scope_delete>
+        <sys_update_name>sys_ui_action_view_2478264e83d0b210b4d4ec80ceaad379</sys_update_name>
+        <sys_update_version display_value="sys_ui_action_view_2478264e83d0b210b4d4ec80ceaad379">a878264e83d0b210b4d4ec80ceaad37c</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-01 20:42:39</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

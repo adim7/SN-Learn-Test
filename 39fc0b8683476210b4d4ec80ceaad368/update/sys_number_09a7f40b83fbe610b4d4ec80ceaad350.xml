@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_942105_learn_tes_position">x_942105_learn_tes_position</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>POS</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-09 18:30:18</sys_created_on>
+        <sys_id>09a7f40b83fbe610b4d4ec80ceaad350</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>POS</sys_name>
+        <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+        <sys_update_name>sys_number_09a7f40b83fbe610b4d4ec80ceaad350</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-09 18:30:18</sys_updated_on>
+    </sys_number>
+</record_update>

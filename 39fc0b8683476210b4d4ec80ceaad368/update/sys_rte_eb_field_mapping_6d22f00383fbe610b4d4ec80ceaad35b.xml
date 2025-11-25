@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rte_eb_field_mapping">
+    <sys_rte_eb_field_mapping action="INSERT_OR_UPDATE">
+        <order>100</order>
+        <referenced_sys_rte_eb_entity/>
+        <source_sys_rte_eb_field display_value="sn_ihub_target_occupation_category_code">2122f00383fbe610b4d4ec80ceaad321</source_sys_rte_eb_field>
+        <sys_class_name>sys_rte_eb_field_mapping</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-09 18:06:19</sys_created_on>
+        <sys_id>6d22f00383fbe610b4d4ec80ceaad35b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+        <sys_policy/>
+        <sys_rte_eb_definition display_value="Occupation Data Mapping_etl_ihub">ab21384f83bbe610b4d4ec80ceaad322</sys_rte_eb_definition>
+        <sys_rte_eb_entity_mapping display_value="IHUB_TEMP_TARGET_MAPPING">e9c178cf83bbe610b4d4ec80ceaad30e</sys_rte_eb_entity_mapping>
+        <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+        <sys_update_name>sys_rte_eb_field_mapping_6d22f00383fbe610b4d4ec80ceaad35b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-09 18:06:19</sys_updated_on>
+        <target_sys_rte_eb_field display_value="Occupation Category Code">1022b44f83bbe610b4d4ec80ceaad370</target_sys_rte_eb_field>
+    </sys_rte_eb_field_mapping>
+</record_update>

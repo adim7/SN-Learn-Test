@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="classified_graded_by" table="x_942105_learn_tes_position_description" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>classified_graded_by</element>
+            <name>x_942105_learn_tes_position_description</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-08 21:23:53</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>classified_graded_by</sys_name>
+            <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+            <sys_update_name>sys_choice_x_942105_learn_tes_position_description_classified_graded_by</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-08 21:23:53</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>classified_graded_by</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>a. Office of Personnel Management</label>
+            <language>en</language>
+            <name>x_942105_learn_tes_position_description</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-08 21:23:52</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-08 21:23:52</sys_updated_on>
+            <value>a_office_of_personnel_management</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>classified_graded_by</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>b. Dept, Agency or Establishment</label>
+            <language>en</language>
+            <name>x_942105_learn_tes_position_description</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-08 21:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-08 21:23:53</sys_updated_on>
+            <value>b_dept_agency_or_establishment</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>classified_graded_by</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>c. Second Level Review</label>
+            <language>en</language>
+            <name>x_942105_learn_tes_position_description</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-08 21:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-08 21:23:53</sys_updated_on>
+            <value>c_second_level_review</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>classified_graded_by</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>d. First Level Review</label>
+            <language>en</language>
+            <name>x_942105_learn_tes_position_description</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-08 21:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-08 21:23:53</sys_updated_on>
+            <value>d_first_level_review</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>classified_graded_by</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>e. Recommended by Supervisor or Initiating Office</label>
+            <language>en</language>
+            <name>x_942105_learn_tes_position_description</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-08 21:23:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-08 21:23:53</sys_updated_on>
+            <value>e_recommended_by_supervisor_or_initiating_office</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

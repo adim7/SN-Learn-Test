@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="c222340383fbe610b4d4ec80ceaad317" extends="sys_import_set_row" label="Occupation Data Mapping" max_length="40" name="x_942105_learn_tes_ihub_import_3621784f83bbe610b4d4ec80ceaad369" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Occupation Description" label="Occupation Description" max_length="70" name="u_occupation_description" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Occupation Category Description" label="Occupation Category Description" max_length="70" name="u_occupation_c_ry_description" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Occupation Category Code" label="Occupation Category Code" max_length="40" name="u_occupation_category_code" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Occupation Type" label="Occupation Type" max_length="40" name="u_occupation_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Occupation Code" label="Occupation Code " max_length="40" name="u_occupation_code" type="string"/>
+    </element>
+</database>

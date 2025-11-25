@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="item_option_new_set">
+    <item_option_new_set action="INSERT_OR_UPDATE">
+        <create_roles/>
+        <description/>
+        <display_title>false</display_title>
+        <internal_name>requsting_office_information</internal_name>
+        <layout>2across</layout>
+        <name/>
+        <order>1000</order>
+        <read_roles/>
+        <set_attributes/>
+        <sys_class_name>item_option_new_set</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-23 17:27:18</sys_created_on>
+        <sys_id>610fcf0583343210b4d4ec80ceaad300</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name>Requsting Office Information</sys_name>
+        <sys_package display_value="Learn-Test" source="x_942105_learn_tes">39fc0b8683476210b4d4ec80ceaad368</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Learn-Test">39fc0b8683476210b4d4ec80ceaad368</sys_scope>
+        <sys_update_name>item_option_new_set_610fcf0583343210b4d4ec80ceaad300</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-23 17:43:34</sys_updated_on>
+        <title>Requsting Office Information</title>
+        <type>one_to_many</type>
+        <version>11</version>
+        <write_roles/>
+    </item_option_new_set>
+</record_update>
